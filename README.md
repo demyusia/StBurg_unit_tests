@@ -1,4 +1,5 @@
 ## Модульное тестирование (Unit Tests)
+[![CI](https://github.com/demyusia/StBurg_unit_tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/StBurg_unit_tests/actions/workflows/ci.yml)
 
 В рамках этого проекта было проведено комплексное юнит-тестирование внутренней логики калькулятора заказов космической бургерной `Stellar Burgers`. Основная цель — обеспечить изоляцию логики и 100% тестовое покрытие.
 
@@ -8,6 +9,7 @@
 * **Мокинг:** Mockito
 * **Покрытие:** JaCoCo
 * **Сборка:** Maven
+* **CI:** GitHub Actions
 
 ### Реализованный функционал:
 * **Покрытие класса Burger:** Полностью протестированы методы управления составом бургера (`setBuns`, `addIngredient`, `removeIngredient`, `moveIngredient`), а также методы получения цены (`getPrice`) и состава чека (`getReceipt`).
@@ -21,3 +23,11 @@
 mvn verify
 ```
  *После выполнения команда создаст html-отчёт в папке `target/site/jacoco/index.html`.*
+
+---
+
+### Отчёт последнего прогона в CI
+Тесты запускаются автоматически при каждом push в ветку `main`, отчёт JaCoCo публикуется на GitHub Pages.
+Отчёт о покрытии: https://demyusia.github.io/StBurg_unit_tests/
+
+В отчёте класс `Burger` покрыт на 100%. Итоговые 43% по пакету складываются потому, что остальные классы (`Bun`, `Ingredient`, `Database`, `Praktikum`) тестами не покрывались.
