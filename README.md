@@ -1,5 +1,5 @@
 ## Модульное тестирование (Unit Tests)
-[![CI](https://github.com/demyusia/StBurg_unit_tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/StBurg_unit_tests/actions/workflows/ci.yml)
+[![CI](https://github.com/demyusia/StBurg_unit_tests/actions/workflows/ci.yml/badge.svg)](https://github.com/demyusia/StBurg_unit_tests/actions/workflows/ci.yml) [![JaCoCo Report](https://img.shields.io/badge/JaCoCo%20Report-View-blue)](https://demyusia.github.io/StBurg_unit_tests/)
 
 В рамках этого проекта было проведено комплексное юнит-тестирование внутренней логики калькулятора заказов космической бургерной `Stellar Burgers`. Основная цель — обеспечить изоляцию логики и 100% тестовое покрытие.
 
